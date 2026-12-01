@@ -1,0 +1,7 @@
+{
+  "teacher": {
+    "salt": "MergingtonSchool2026",
+    "iterations": 260000,
+    "password_hash": "f3a21c70dfd16f2a4b58641c14d4d2b5aed3043e92d0f3d276869205aa767158"
+  }
+}
